@@ -1,0 +1,57 @@
+EMPLOYEE DATABASE - STRICTLY CONFIDENTIAL
+==========================================
+
+Export Date: 2024-01-20
+Department: Human Resources
+
+Employee Record #1:
+-------------------
+Full Name: John Michael Smith
+Social Security Number: 123-45-6789
+Date of Birth: 03/15/1985
+Driver License: D1234567 (California)
+Email: john.smith@company.com
+Phone: +1-555-123-4567
+Address: 123 Main Street, Los Angeles, CA 90001
+
+Employee Record #2:
+-------------------
+Full Name: Maria Garcia Rodriguez
+SSN: 987-65-4321
+DOB: 07/22/1990
+DL: TX987654321
+Email: maria.garcia@company.com
+Phone: (555) 234-5678
+Address: 456 Oak Avenue, Houston, TX 77001
+
+Employee Record #3:
+-------------------
+Name: David Lee Chen
+SS#: 456-78-9012
+Birth Date: 11/30/1988
+License Number: NY-123-456-789
+Contact: david.chen@company.com
+Mobile: 555.345.6789
+Residence: 789 Pine Street, New York, NY 10001
+
+Employee Record #4:
+-------------------
+Employee: Sarah Johnson Williams
+Social Security: 321-54-9876
+DOB: 05/18/1992
+DL Number: FL-D123-456-789-012
+Email: sarah.johnson@company.com
+Tel: +1 (555) 456-7890
+Address: 321 Elm Drive, Miami, FL 33101
+
+Employee Record #5:
+-------------------
+Name: Robert Brown Anderson
+SSN: 234-56-7890
+Date of Birth: 09/25/1987
+License: IL234567890
+Email: robert.brown@company.com
+Phone: 555-567-8901
+Location: 654 Maple Road, Chicago, IL 60601
+
+--- CONFIDENTIAL - DO NOT DISTRIBUTE ---

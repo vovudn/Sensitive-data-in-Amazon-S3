@@ -1,0 +1,28 @@
+# terraform.tfvars.example - File mẫu cho biến Terraform
+# Sao chép file này thành terraform.tfvars và điền thông tin của bạn
+
+# AWS Region để triển khai
+aws_region = "us-east-1"
+
+# Tên S3 bucket (phải duy nhất trên toàn cầu AWS)
+# ⚠️ CHÚ Ý: Bạn chỉ cần ĐIỀN TÊN vào đây, Terraform sẽ TỰ ĐỘNG TẠO bucket
+# ❌ KHÔNG cần tạo bucket trước trên AWS Console
+# ✅ Chỉ cần nghĩ ra tên duy nhất và điền vào
+#
+# Quy tắc đặt tên:
+# - Chữ thường, số, dấu gạch ngang (-)
+# - 3-63 ký tự
+# - Duy nhất toàn cầu (không trùng với bất kỳ bucket nào trên thế giới)
+#
+# Ví dụ tốt:
+# bucket_name = "acmecorp-macie-prod-x7k2m"
+# bucket_name = "company123-sensitive-data-2024"
+# bucket_name = "yourname-macie-test-jan2024"
+bucket_name = "your-unique-bucket-name-here"
+
+# Email để nhận cảnh báo từ Macie
+# Ví dụ: "security-team@company.com"
+alert_email = "your-email@example.com"
+
+# Môi trường triển khai
+environment = "dev"

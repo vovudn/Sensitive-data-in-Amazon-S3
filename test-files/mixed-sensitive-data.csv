@@ -1,0 +1,11 @@
+CustomerID,FullName,Email,Phone,SSN,CreditCard,ExpiryDate,CVV,Address,City,State,ZipCode
+1001,John Smith,john.smith@email.com,555-123-4567,123-45-6789,4532-1234-5678-9010,12/2025,123,"123 Main St",Los Angeles,CA,90001
+1002,Mary Johnson,mary.j@email.com,555-234-5678,987-65-4321,5425-2334-3010-9876,08/2026,456,"456 Oak Ave",Houston,TX,77001
+1003,Robert Davis,rdavis@email.com,555-345-6789,456-78-9012,3782-822463-10005,03/2027,789,"789 Pine St",New York,NY,10001
+1004,Patricia Brown,pbrown@email.com,555-456-7890,321-54-9876,6011-1234-5678-9012,11/2025,234,"321 Elm Dr",Miami,FL,33101
+1005,Michael Wilson,mwilson@email.com,555-567-8901,234-56-7890,4024007198964305,09/2026,567,"654 Maple Rd",Chicago,IL,60601
+1006,Jennifer Taylor,jtaylor@email.com,555-678-9012,567-89-0123,4916-3385-0821-6420,06/2027,890,"987 Cedar Ln",Seattle,WA,98101
+1007,David Martinez,dmartinez@email.com,555-789-0123,890-12-3456,5105-1051-0510-5100,04/2025,321,"147 Birch Ct",Phoenix,AZ,85001
+1008,Lisa Anderson,landerson@email.com,555-890-1234,345-67-8901,4532-8888-7777-6666,07/2027,654,"258 Spruce Way",Boston,MA,02101
+1009,James Thomas,jthomas@email.com,555-901-2345,678-90-1234,3714-496353-98431,10/2026,987,"369 Willow Path",Denver,CO,80201
+1010,Barbara Moore,bmoore@email.com,555-012-3456,901-23-4567,5425-9999-8888-7777,02/2028,147,"741 Ash Blvd",Portland,OR,97201

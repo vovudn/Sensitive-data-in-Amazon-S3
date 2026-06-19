@@ -1,0 +1,94 @@
+MEDICAL RECORDS - HIPAA PROTECTED INFORMATION
+==============================================
+
+Hospital: General Medical Center
+Department: Patient Records
+Export Date: 2024-01-20
+
+PATIENT RECORD #1
+-----------------
+Patient Name: Jennifer Anne Taylor
+Patient ID: MRN-2024-001
+Date of Birth: 04/12/1975
+Social Security: 567-89-0123
+Medical Record Number: 2024-MED-001234
+
+Diagnosis: Type 2 Diabetes Mellitus
+Treatment Plan: Metformin 500mg twice daily
+Insurance: Blue Cross Blue Shield
+Policy Number: BC123456789
+Group Number: GRP-TECH-001
+
+Recent Lab Results:
+- HbA1c: 7.2%
+- Fasting Glucose: 145 mg/dL
+- Blood Pressure: 130/85 mmHg
+
+PATIENT RECORD #2
+-----------------
+Name: Michael James Wilson
+Patient ID: MRN-2024-002
+DOB: 08/30/1982
+SSN: 890-12-3456
+Medical Record: 2024-MED-005678
+
+Primary Diagnosis: Hypertension
+Secondary Diagnosis: Hyperlipidemia
+Medications:
+- Lisinopril 10mg daily
+- Atorvastatin 20mg at bedtime
+
+Insurance Provider: United Healthcare
+Member ID: UHC987654321
+Rx Bin: 610020
+
+PATIENT RECORD #3
+-----------------
+Patient: Emily Rose Martinez
+MRN: 2024-MED-009012
+Birth Date: 12/15/1990
+SS Number: 345-67-8901
+Health Record Number: HRN-2024-003
+
+Condition: Asthma
+Prescription: Albuterol inhaler as needed
+Allergies: Penicillin, Peanuts
+
+Insurance: Aetna
+Policy: AET456789012
+Phone: (555) 678-9012
+
+PATIENT RECORD #4
+-----------------
+Name: Christopher David Brown
+Patient Number: P-2024-004
+Date of Birth: 06/20/1968
+Social Security Number: 678-90-1234
+Medical ID: MED-2024-456789
+
+Diagnosis: Coronary Artery Disease
+Procedure: Cardiac catheterization performed 01/15/2024
+Follow-up: Scheduled for 02/15/2024
+
+Cardiologist: Dr. Sarah Johnson
+Insurance: Medicare
+Medicare Number: 1AB2-CD3-EF45
+
+PATIENT RECORD #5
+-----------------
+Patient Name: Amanda Michelle Lee
+MRN: 2024-MED-007890
+DOB: 03/08/1995
+SSN: 901-23-4567
+Record Number: REC-2024-008
+
+Chief Complaint: Migraine headaches
+Treatment: Sumatriptan 50mg as needed
+Last Visit: 01/18/2024
+Next Appointment: 03/18/2024
+
+Insurance Company: Cigna
+Member ID: CIG789012345
+Primary Care Physician: Dr. Robert Chen
+
+--- PROTECTED HEALTH INFORMATION - HIPAA COMPLIANT ---

@@ -1,0 +1,40 @@
+CONFIDENTIAL - CUSTOMER PAYMENT INFORMATION
+===========================================
+
+Customer Database Export - 2024
+
+Customer ID: CUST-001
+Name: Nguyen Van A
+Credit Card Number: 4532-1234-5678-9010
+Expiration Date: 12/2025
+CVV: 123
+Card Type: VISA
+
+Customer ID: CUST-002
+Name: Tran Thi B
+Credit Card Number: 5425-2334-3010-9876
+Expiration Date: 08/2026
+CVV: 456
+Card Type: MASTERCARD
+
+Customer ID: CUST-003
+Name: Le Van C
+Credit Card Number: 3782-822463-10005
+Expiration Date: 03/2027
+CVV: 789
+Card Type: AMERICAN EXPRESS
+
+Customer ID: CUST-004
+Name: Pham Thi D
+Credit Card Number: 6011-1234-5678-9012
+Expiration Date: 11/2025
+CVV: 234
+Card Type: DISCOVER
+
+Customer ID: CUST-005
+Name: Hoang Van E
+Credit Card: 4024007198964305
+Exp: 09/2026
+Security Code: 567
+
+--- END OF PAYMENT DATA ---
